@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "nome": "Produto 1",
+        "data_validade": "2023-12-31",
+        "quantidade": 10,
+        "cod_interno": "P001",
+        "cod_barras": "1234567890123"
+    },
+    {
+        "id": 2,
+        "nome": "Teste de produto",
+        "data_validade": "2026-05-12",
+        "quantidade": 88,
+        "cod_interno": "1203",
+        "cod_barras": "789654643123",
+        "id_repositor": 2,
+        "corredor": "Empacotados"
+    }
+]

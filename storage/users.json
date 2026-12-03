@@ -1,0 +1,21 @@
+[
+    {
+        "id": 1,
+        "nome": "Administrador",
+        "email": "admin@scvm.com",
+        "senha": "1234",
+        "tipo": "admin"
+    },
+    {
+        "id": 2,
+        "nome_emp": "Teste dos Santos",
+        "email": "teste@gmail.com",
+        "senha": "$2y$10$wYqqXsnD3WCRTQDH3gkyrOHT6pEKwgcNb3C0ydEVHa7aIAV6TS6qq", 
+        "senha_padrao": true,
+        "tipo": "repositor",
+        "corredor": "Empacotados"
+    },
+    {
+        "comentario": "Senha: asdf1234"
+    }
+]
